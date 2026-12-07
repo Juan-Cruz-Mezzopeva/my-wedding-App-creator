@@ -70,14 +70,14 @@ const wedding: WeddingConfig = {
       "Hay encuentros que llegan como respuesta a una oración y personas que se convierten en hogar.",
       "Hoy elegimos unir nuestros caminos, nuestros sueños y nuestras vidas, con Dios como guía y fundamento de nuestro amor.",
     ],
-    galleryTitle: "Acompañanos en esta aventura juntos",
-    gallerySubtitle: "sé testigo del inicio de nuestro viaje",
+    galleryTitle: "Acompañanos en esta aventura juntos.",
+    gallerySubtitle: "Sé testigo del inicio de nuestro viaje",
   },
 
   // PENDIENTE: los novios todavía no tienen el itinerario definido
   schedule: [
     { label: "Ceremonia civil y religiosa:", time: "19:00", suffix: "hs" },
-    { label: "Fiesta:", time: "hasta las 03:00", suffix: "hs" },
+    { label: "Fiesta:", time: "Hasta las 03:00", suffix: "hs" },
   ],
 
   location: {
@@ -154,7 +154,7 @@ const wedding: WeddingConfig = {
     intro:
       "Aunque parezca una frase hecha, de corazón creemos que tu presencia es nuestro mejor regalo",
     detail:
-      "Si aun así querés hacernos un presente, podés transferir el monto que desees a la siguiente cuenta.",
+      "Si aún así querés hacernos un presente, podés transferir el monto que desees a la siguiente cuenta.",
     // PENDIENTE: confirmar si los regalos van a la misma cuenta que las tarjetas
     transfer: {
       alias: "JyF-NuestraBoda",
