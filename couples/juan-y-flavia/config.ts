@@ -22,7 +22,7 @@ const wedding: WeddingConfig = {
     dark: "#141B2D", // azul casi negro: textos, footer, pantalla de carga
     light: "#EFE6D5", // marfil
     mist: "#F8F5EE", // blanco cálido
-    muted: "#6B1E2E", // bordó: textos secundarios
+    muted: "#C6A15B", // dorado (igual que accent): textos secundarios
     accent: "#C6A15B", // dorado: líneas, monograma, "Nos casamos"
   },
 
