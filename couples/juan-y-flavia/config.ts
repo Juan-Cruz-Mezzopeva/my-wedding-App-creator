@@ -43,6 +43,7 @@ const wedding: WeddingConfig = {
       "/galeria-2.webp",
       "/galeria-3.webp",
       "/galeria-4.webp",
+      "/galeria-5.webp",
     ],
     // Piezas de la pantalla de inicio con forma de carta
     envelope: {
