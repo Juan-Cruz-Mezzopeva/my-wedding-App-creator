@@ -51,8 +51,8 @@ const wedding: WeddingConfig = {
       "Hoy, con el corazón lleno de ilusión, elegimos compartir la vida juntos.",
       "¡Te esperamos para celebrar este nuevo comienzo!",
     ],
-    galleryTitle: "Acompañanos en esta aventura juntos",
-    gallerySubtitle: "sé testigo del inicio de nuestro viaje",
+    galleryTitle: "Acompañanos en esta aventura juntos.",
+    gallerySubtitle: "Sé testigo del inicio de nuestro viaje",
   },
 
   schedule: [
@@ -131,7 +131,7 @@ const wedding: WeddingConfig = {
     intro:
       "Aunque parezca una frase hecha, de corazón creemos que tu presencia es nuestro mejor regalo",
     detail:
-      "Si aun así querés hacernos un presente, podés elegir algo de la lista o transferir el monto que desees para nuestra luna de miel, a la siguiente cuenta.",
+      "Si aún así querés hacernos un presente, podés elegir algo de la lista o transferir el monto que desees para nuestra luna de miel, a la siguiente cuenta.",
     transfer: {
       alias: "alias.de.los.novios",
       cvu: "-------",
