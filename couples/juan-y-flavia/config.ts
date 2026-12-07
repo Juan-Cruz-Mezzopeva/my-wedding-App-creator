@@ -94,7 +94,7 @@ const wedding: WeddingConfig = {
     lodging: true,
     prices: true,
     gallery: true, // se muestra sola cuando haya fotos en media.gallery
-    dressCode: false, // PENDIENTE: no lo definieron todavía
+    dressCode: true,
     gifts: true,
     photoUpload: false, // se activa más cerca de la fecha
   },
@@ -146,8 +146,14 @@ const wedding: WeddingConfig = {
   },
 
   dressCode: {
-    title: "",
-    groups: [],
+    title: "Formal elegante",
+    groups: [
+      { title: "Ellos", items: ["Traje o saco", "Evitar el color azul"] },
+      {
+        title: "Ellas",
+        items: ["Evitar colores claros como blanco, marfil, plata y beige"],
+      },
+    ],
   },
 
   gifts: {
